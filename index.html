@@ -1,90 +1,270 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css" />
-    <title>Ahmed_Ab</title>
-  </head>
-  <body>
-    <div class="container"></div>
-    <header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <img src="assets/svg/ahmed-ab-logo.svg" alt="Ahmed_Ab logo">
+  <title>Ahmed Ab | Game Developer & Programmer</title>
 
-      <nav class="navigation">
-        <ul>
-          <li><a href="#aboutMe">About Me</a></li>
-          <li><a href="#MyWorks">My Works</a></li>
-          <li><a href="#contactMe">Contact</a></li>
-        </ul>
-      </nav>
-    </header>
-    <hr />
+  <meta
+    name="description"
+    content="Welcome to Ahmed Ab's portfolio. Explore my work in game development, programming, web development, Python, JavaScript and Godot."
+  >
 
-    <section class="hero">
-      <img class="arrow" src="assets/svg/arrow.svg" alt="arrow" />
+  <meta name="author" content="Ahmed Ab">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#222831">
+
+  <link rel="canonical" href="https://tutoriel-project.pages.dev/">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Ab | Game Developer & Programmer">
+  <meta
+    property="og:description"
+    content="Explore Ahmed Ab's portfolio, projects and programming journey."
+  >
+  <meta property="og:url" content="https://tutoriel-project.pages.dev/">
+  <meta property="og:site_name" content="Ahmed Ab">
+
+  <!-- Website structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Ahmed Ab",
+    "url": "https://tutoriel-project.pages.dev/",
+    "author": {
+      "@type": "Person",
+      "name": "Ahmed Ab",
+      "url": "https://tutoriel-project.pages.dev/",
+      "sameAs": [
+        "https://github.com/ahmedaboulal01-prog"
+      ],
+      "jobTitle": "Game Developer and Programmer"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <a href="#home" class="logo-link" aria-label="Ahmed Ab home">
+      <img
+        src="assets/svg/ahmed-ab-logo.svg"
+        alt="Ahmed Ab"
+        class="logo"
+      >
+    </a>
+
+    <nav class="navigation" aria-label="Main navigation">
+      <ul>
+        <li><a href="#aboutMe">About Me</a></li>
+        <li><a href="#MyWorks">My Works</a></li>
+        <li><a href="#contactMe">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+      <img
+        class="arrow"
+        src="assets/svg/arrow.svg"
+        alt=""
+        aria-hidden="true"
+      >
+
       <div class="heroSub">
-        <h1 class="name">I'm Ahmeed</h1>
-        <h1 class="title">Game Developer</h1>
+        <p class="intro">Hello, I'm</p>
+
+        <h1 class="name">Ahmed Ab</h1>
+
+        <h2 class="title">Game Developer</h2>
+
+        <p class="heroDescription">
+          Programmer passionate about building games,
+          websites and creative digital experiences.
+        </p>
+
         <div class="heroBtns">
-          <a class="hireMe" href="#contactMe">Hire me</a>
-          <a class="cv" href="assets/Musaab_Kubbi_Software_Engineer.pdf" download
-            >Download CV
-            <img src="assets/svg/download.svg" alt="download button"
-          /></a>
+          <a class="hireMe" href="#contactMe">
+            Contact Me
+          </a>
+
+          <a class="cv" href="CV.pdf" download>
+            Download CV
+            <img src="assets/svg/download.svg" alt="">
+          </a>
         </div>
       </div>
-      <img src="assets/svg/Hero.svg" alt="hero image" class="heroImg" />
+
+      <img
+        src="assets/svg/Hero.svg"
+        alt="Game development illustration"
+        class="heroImg"
+      >
+
     </section>
 
+    <!-- About Me -->
     <section class="aboutMe" id="aboutMe">
+
       <img
         src="assets/svg/AboutMe.svg"
-        alt="aboutMe image"
+        alt="About Ahmed"
         class="aboutMeImg"
-      />
+        loading="lazy"
+      >
+
       <div class="textContainer">
+
         <div class="textTitle">
-          <h1 class="aboutName">About</h1>
-          <h1 class="aboutTitle">me</h1>
-          <img src="assets/svg/lightbulb.svg" alt="ligh" class="light" />
-        </div>
-        <p class="aboutMePar">
-Hello! I'm Ahmed, an aspiring Game Developer and Programmer passionate about technology, creativity, and building digital experiences.I enjoy exploring the world of programming, developing websites, and creating games. I work with technologies such as Python, HTML, CSS, JavaScript, GDScript, and Godot Engine.I'm always eager to learn new skills, solve challenging problems, and turn creative ideas into real projects. My goal is to become a professional software and game developer, build useful applications, and create games that people enjoy.**I believe every great project starts with a simple idea and the determination to bring it to life.**
-        </p>
-      </div>
-    </section>
+          <h2 class="aboutName">About</h2>
+          <h2 class="aboutTitle">me</h2>
 
-    <section class="works" id="MyWorks">
-      <div class="worksContainer">
-        <div class="projectTitle">
-          <h1 class="aboutName">My recent</h1>
-          <h1 class="aboutTitle">works</h1>
-          <h1> </h1>
-    </section>
-
-    <section class="contactContainer" id="contactMe">
-      <div class="contactTitle">
-        <h1 class="aboutName">Contact</h1>
-        <h1 class="aboutTitle">me</h1>
-      </div>
-      <div class="contact">
-        <div class="emailAndPhone">
-          <img src="assets/svg/Email.svg" alt="email logo" />
-          <a href="mailto:mkbusiness202@gmail.com"
-            ><h3>ahmedaboulal01@gmail.com</h3></a
+          <img
+            src="assets/svg/lightbulb.svg"
+            alt=""
+            class="light"
           >
         </div>
-        <div class="emailAndPhone">
-          <img src="assets/svg/phone.svg" alt="phone logo" />
-          <h3>+212784906086</h3>
-        </div>
+
+        <p class="aboutMePar">
+          Hello! I'm Ahmed, a passionate programmer and aspiring
+          game developer interested in technology and creativity.
+
+          I enjoy building websites, developing games and exploring
+          new programming technologies.
+
+          I work with Python, HTML, CSS, JavaScript, GDScript
+          and Godot Engine.
+
+          My goal is to keep learning, improve my programming skills
+          and turn creative ideas into useful digital projects.
+        </p>
+
       </div>
     </section>
-    <hr />
-    <footer>
-      <p>Built by AHMED.</p>
-    </footer>
-  </body>
+
+    <!-- My Works -->
+    <section class="works" id="MyWorks">
+
+      <div class="worksContainer">
+
+        <div class="projectTitle">
+          <h2 class="aboutName">My recent</h2>
+          <h2 class="aboutTitle">works</h2>
+        </div>
+
+        <p class="sectionDescription">
+          A selection of visual previews from my work.
+        </p>
+
+        <div class="projectsGrid">
+
+          <article class="projectCard">
+            <img
+              src="assets/imgs/app.png"
+              alt="Application project preview"
+              loading="lazy"
+            >
+            <h3>Application Project</h3>
+            <p>Application interface preview.</p>
+          </article>
+
+          <article class="projectCard">
+            <img
+              src="assets/imgs/landingPage.png"
+              alt="Landing page project preview"
+              loading="lazy"
+            >
+            <h3>Landing Page</h3>
+            <p>Website landing page preview.</p>
+          </article>
+
+          <article class="projectCard">
+            <img
+              src="assets/imgs/webApp.png"
+              alt="Web application project preview"
+              loading="lazy"
+            >
+            <h3>Web Application</h3>
+            <p>Web application interface preview.</p>
+          </article>
+
+        </div>
+
+        <a
+          href="https://github.com/ahmedaboulal01-prog"
+          class="githubButton"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Explore My GitHub
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contactContainer" id="contactMe">
+
+      <div class="contactTitle">
+        <h2 class="aboutName">Contact</h2>
+        <h2 class="aboutTitle">me</h2>
+      </div>
+
+      <p class="sectionDescription">
+        Interested in my work? Feel free to get in touch.
+      </p>
+
+      <div class="contact">
+
+        <div class="emailAndPhone">
+          <img src="assets/svg/Email.svg" alt="Email">
+
+          <a href="mailto:ahmedaboulal01@gmail.com">
+            ahmedaboulal01@gmail.com
+          </a>
+        </div>
+
+        <div class="emailAndPhone">
+          <img src="assets/svg/github.svg" alt="GitHub">
+
+          <a
+            href="https://github.com/ahmedaboulal01-prog"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub Profile
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    <p>Designed and built by <strong>Ahmed Ab</strong>.</p>
+    <p class="footerCopyright">
+      © 2026 Ahmed Ab. All rights reserved.
+    </p>
+  </footer>
+
+</body>
 </html>
