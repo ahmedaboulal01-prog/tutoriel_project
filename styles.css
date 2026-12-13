@@ -31,7 +31,7 @@ a {
 
 hr {
   border: none;
-  border-top: 1px solid rgba(255,255,255,0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .section {
@@ -83,17 +83,16 @@ hr {
 
 .hero {
   max-width: 1100px;
-  min-height: 570px;
+  min-height: 520px;
   margin: 40px auto 90px;
-  padding: 50px 25px;
+  padding: 70px 25px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 50px;
 }
 
 .heroContent {
-  flex: 1;
+  width: 100%;
+  max-width: 750px;
 }
 
 .intro {
@@ -156,46 +155,6 @@ hr {
   transform: translateY(-3px);
 }
 
-/* Hero Decoration */
-
-.heroDecoration {
-  width: 370px;
-  height: 370px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  border: 1px solid rgba(0,173,181,0.3);
-  background: radial-gradient(
-    circle,
-    rgba(0,173,181,0.13),
-    transparent 70%
-  );
-}
-
-.decorationCircle {
-  width: 230px;
-  height: 230px;
-  border-radius: 50%;
-  background: var(--surface);
-  border: 2px solid var(--primary);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 45px rgba(0,173,181,0.13);
-}
-
-.decorationCircle span {
-  color: var(--muted);
-  font-size: 25px;
-}
-
-.decorationCircle strong {
-  color: var(--primary);
-  font-size: 55px;
-}
-
 /* Section Headings */
 
 .sectionHeading {
@@ -221,30 +180,12 @@ hr {
 /* About */
 
 .aboutContent {
-  display: flex;
-  align-items: center;
-  gap: 60px;
-}
-
-.aboutDecoration {
-  width: 300px;
-  height: 300px;
-  flex-shrink: 0;
-  border-radius: 25px;
-  background: var(--surface);
-  border: 1px solid rgba(0,173,181,0.3);
-  display: grid;
-  place-items: center;
-}
-
-.aboutDecoration span {
-  color: var(--primary);
-  font-size: 90px;
-  font-weight: 800;
+  max-width: 850px;
+  margin: auto;
 }
 
 .aboutText {
-  flex: 1;
+  width: 100%;
 }
 
 .aboutText p {
@@ -258,19 +199,23 @@ hr {
 
 .skillsGrid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
 
 .skillCard {
-  position: relative;
   background: var(--surface);
-  border: 1px solid rgba(255,255,255,0.07);
+  border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: 15px;
   padding: 30px 20px;
   text-align: center;
   transition: 0.3s ease;
-  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  min-height: 190px;
 }
 
 .skillCard:hover {
@@ -279,12 +224,23 @@ hr {
   background: #303943;
 }
 
-.skillCard span {
-  display: block;
-  color: var(--primary);
-  font-size: 12px;
-  margin-bottom: 10px;
-  letter-spacing: 2px;
+.skillIcon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skillIcon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.skillCard:hover .skillIcon img {
+  transform: scale(1.1);
 }
 
 .skillCard h3 {
@@ -299,9 +255,9 @@ hr {
   padding: 85px 25px;
   background: linear-gradient(
     135deg,
-    rgba(0,173,181,0.06),
+    rgba(0, 173, 181, 0.06),
     transparent,
-    rgba(0,173,181,0.04)
+    rgba(0, 173, 181, 0.04)
   );
 }
 
@@ -317,7 +273,7 @@ hr {
   text-align: center;
   border-radius: 20px;
   background: var(--surface);
-  border: 1px solid rgba(0,173,181,0.25);
+  border: 1px solid rgba(0, 173, 181, 0.25);
 }
 
 .comingSoonIcon {
@@ -362,7 +318,7 @@ hr {
   width: 310px;
   padding: 20px;
   background: var(--surface);
-  border: 1px solid rgba(255,255,255,0.07);
+  border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: 14px;
 }
 
@@ -375,7 +331,7 @@ hr {
   width: 45px;
   height: 45px;
   border-radius: 12px;
-  background: rgba(0,173,181,0.15);
+  background: rgba(0, 173, 181, 0.15);
   color: var(--primary);
   display: grid;
   place-items: center;
@@ -414,29 +370,6 @@ footer strong {
 /* Tablet */
 
 @media (max-width: 850px) {
-  .hero {
-    gap: 25px;
-  }
-
-  .heroDecoration {
-    width: 280px;
-    height: 280px;
-  }
-
-  .decorationCircle {
-    width: 190px;
-    height: 190px;
-  }
-
-  .aboutContent {
-    gap: 30px;
-  }
-
-  .aboutDecoration {
-    width: 230px;
-    height: 230px;
-  }
-
   .skillsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -466,11 +399,9 @@ footer strong {
   }
 
   .hero {
-    flex-direction: column;
-    align-items: flex-start;
     min-height: auto;
     margin: 45px auto 70px;
-    padding: 25px 20px;
+    padding: 45px 20px;
   }
 
   .hero h1 {
@@ -485,42 +416,9 @@ footer strong {
     font-size: 13px;
   }
 
-  .heroDecoration {
-    width: 230px;
-    height: 230px;
-    align-self: center;
-  }
-
-  .decorationCircle {
-    width: 165px;
-    height: 165px;
-  }
-
-  .decorationCircle span {
-    font-size: 20px;
-  }
-
-  .decorationCircle strong {
-    font-size: 42px;
-  }
-
   .section {
     margin: 75px auto;
     padding: 0 18px;
-  }
-
-  .aboutContent {
-    flex-direction: column;
-    gap: 30px;
-  }
-
-  .aboutDecoration {
-    width: 210px;
-    height: 210px;
-  }
-
-  .aboutDecoration span {
-    font-size: 70px;
   }
 
   .aboutText p {
@@ -534,6 +432,13 @@ footer strong {
 
   .skillCard {
     padding: 22px 10px;
+    min-height: 155px;
+    gap: 13px;
+  }
+
+  .skillIcon {
+    width: 62px;
+    height: 62px;
   }
 
   .skillCard h3 {
